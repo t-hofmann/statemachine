@@ -2,7 +2,7 @@
 
 Project to implement a state machine as an **executor**.
 
-It's features are oriented on UML's state machine diagram. 
+It's features are oriented on [*UML's state machine diagram*](https://en.wikipedia.org/wiki/UML_state_machine). 
 
 We are not so bold as to promise that it will comply to the *[Precise Semantics of UML State Machines](https://www.omg.org/spec/PSSM/1.0/Beta1/)" but aim for a reasonable and tested execution-implementation.
 
