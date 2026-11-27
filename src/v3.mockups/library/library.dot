@@ -1,0 +1,32 @@
+digraph "" {
+	graph [
+		fontname=arial,
+		fontsize=16,
+		label=Bibliothek,
+		labeljust=left,
+		labelloc=top,
+	];
+	node [
+		fontname=arial,
+		fillcolor=lightgrey,
+		style=filled
+	];
+	edge [
+		fontname=arial,
+		fontsize=9,
+		label="\E"
+	];
+	
+	"Im Regal";
+	"Im Magazin";
+	"Ausgeliehen";
+	"CHOICE";
+	"Ausgeschieden";
+	
+	"Im Regal" -> "Ausgeliehen" [label=ausleihen];	
+	"Im Magazin" -> "CHOICE" [label=prüfen];
+	"CHOICE" -> "Im Regal"	   [label=" [ok]"];
+	"CHOICE" -> "Ausgeschieden"  [label=" [nicht ok]"];
+
+	"Ausgeliehen" -> "Im Magazin" [label="zurückgeben"];
+}

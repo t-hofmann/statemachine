@@ -1,0 +1,35 @@
+digraph "" {
+	graph [
+		fontname=arial,
+		fontsize=16,
+		label=Process,
+		labeljust=left,
+		labelloc=top,
+	];
+	node [
+		fontname=arial,
+		fillcolor=lightgrey,
+		style=filled
+	];
+	edge [
+		fontname=arial,
+		fontsize=9,
+		label="\E"
+	];
+	
+	"initialized";
+	"running";
+	"stopped";
+	"done";
+	
+	"initialized" -> "running" [label=start];	
+	"initialized" -> "stopped" [label=stop];
+	"initialized" -> "done"	   [label=quit];
+
+	"running" -> "running" [label=""];
+	"running" -> "stopped" [label=stop];
+	"running" -> "done"	   [label=quit];
+	
+	"stopped" -> "running" [label=start];
+	"stopped" -> "done"	   [label=quit];
+}
