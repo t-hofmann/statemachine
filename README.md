@@ -44,6 +44,8 @@ The **started** *state* loops through its *default transition* (dashed transitio
 
 ![process](src/v3.mockups/process/process.svg)
 
+A corresponding [DOT-file](src/v3.mockups/process/process.dot) is also available.
+
 ## Book in a Library [DEU]
 
 Following is a rough sketch of one book in a library.
