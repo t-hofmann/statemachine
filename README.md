@@ -40,7 +40,7 @@ A process with four *states* (**initialized**, **started**, **stopped**, **done*
 
 The *triggers* **start**, **stop** and **quit** can be sent to that process. A *transition* from a *state* is taken once a matching *trigger* is received, else the *default transition* (if any) is used.
 
-The **started** *state* loops through its *default transition* (dashed transition) until it receives a trigger telling it to either **stop** or **quit**. That *default transition* has an *effect* (prefixed with "/")called working **working**.
+The **started** *state* loops through its *default transition* (dashed transition) until it receives a trigger telling it to either **stop** or **quit**. The *effect* of that *default transition* is **working** (prefixed with "/").
 
 ![process](src/v3.mockups/process/process.svg)
 
