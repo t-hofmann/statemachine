@@ -20,13 +20,13 @@ digraph "" {
 	"Im Regal";
 	"Im Magazin";
 	"Ausgeliehen";
-	"CHOICE";
-	"Ausgeschieden";
+	"inspectChoice" [label="", shape=diamond, fillcolor="white",width=0.4,height=0.3];
+	"Ausgeschieden" [penwidth=3];
 	
 	"Im Regal" -> "Ausgeliehen" [label=ausleihen];	
-	"Im Magazin" -> "CHOICE" [label=prüfen];
-	"CHOICE" -> "Im Regal"	   [label=" [ok]"];
-	"CHOICE" -> "Ausgeschieden"  [label=" [nicht ok]"];
+	"Im Magazin" -> "inspectChoice" [label=prüfen];
+	"inspectChoice" -> "Im Regal"	   [label=" [ok]"];
+	"inspectChoice" -> "Ausgeschieden"  [label=" [nicht ok]"];
 
 	"Ausgeliehen" -> "Im Magazin" [label="zurückgeben"];
 }

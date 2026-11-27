@@ -18,18 +18,18 @@ digraph "" {
 	];
 	
 	"initialized";
-	"running";
+	"started";
 	"stopped";
-	"done";
+	"done" [penwidth=3];
 	
-	"initialized" -> "running" [label=start];	
+	"initialized" -> "started" [label=start];	
 	"initialized" -> "stopped" [label=stop];
 	"initialized" -> "done"	   [label=quit];
 
-	"running" -> "running" [label=""];
-	"running" -> "stopped" [label=stop];
-	"running" -> "done"	   [label=quit];
+	"started" -> "started" [label=" /working",style=dashed];
+	"started" -> "stopped" [label=stop];
+	"started" -> "done"	   [label=quit];
 	
-	"stopped" -> "running" [label=start];
+	"stopped" -> "started" [label=start];
 	"stopped" -> "done"	   [label=quit];
 }

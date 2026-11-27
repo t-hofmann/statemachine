@@ -20,6 +20,9 @@ func TestLibrary(t *testing.T) {
 			Transition("Im Magazin", "Beschädigt", Guard("nicht ok")),
 		),
 	)
+
+	RenderDot(m, "library.dot")
+	RenderSVG(m, "library.svg")
 }
 
 func inspect() string {
