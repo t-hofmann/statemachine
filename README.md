@@ -1,9 +1,10 @@
-# Statemachine
+# StateMachine
 
-Project to implement a statemachine as an **executor** with states (onEntry, onExit), transitions  (trigger, guards, effects), and submachines.
+Project to implement a state machine as an **executor**.
 
 It's features are oriented on UML's statechart diagram. 
-The execution semantics will be reasonable and tested.
+
+We are not so bold as to promise that it will comply to the *[Precise Semantics of UML State Machines](https://www.omg.org/spec/PSSM/1.0/Beta1/)" but aim for a reasonable and tested execution-implementation.
 
 ## Planned Features:
 
