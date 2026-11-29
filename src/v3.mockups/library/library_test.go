@@ -4,7 +4,9 @@ import "testing"
 
 func TestLibrary(t *testing.T) {
 
-	m = NewStatemachine(
+	book = NewBook() // only inspect function is mocked, see below
+
+	m = NewStateMachine(
 		Label("Bibliothek"),
 
 		Label("Buch"),
@@ -14,20 +16,22 @@ func TestLibrary(t *testing.T) {
 		Transition("Im Regal", "Ausgeliehen", Trigger("ausleihen")),
 
 		Choice(
-			Label(prüfen),
-			Effect(inspect),
+			Label("prüfen"),
+			ChoiceFn(book.inspect),
 			Transition("Im Magazin", "Im Regal", Guard("ok")),
 			Transition("Im Magazin", "Beschädigt", Guard("nicht ok")),
 		),
 	)
 
+	// render/export to DOT and SVG
 	RenderDot(m, "library.dot")
 	RenderSVG(m, "library.svg")
 }
 
-func inspect() string {
+// connection between Choice and guarded transitions via returned string
+func (b Book) inspect() string {
 
-	if book.condition == "ok" {
+	if b.condition == "ok" {
 		return "ok"
 	}
 
