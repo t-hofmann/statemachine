@@ -17,7 +17,6 @@ We are not so bold as to promise that the execution semantics will comply to the
     - Trigger
     - Guards
     - Effect
-  - **Fork/Join**
   - **State Types**
     - State
     - End
@@ -28,6 +27,7 @@ We are not so bold as to promise that the execution semantics will comply to the
     - Pseudo States
       - Choice
       - Junction
+      - Fork/Join
 - **Export**
   - DOT 
   - SVG
