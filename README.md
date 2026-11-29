@@ -2,9 +2,9 @@
 
 Project to implement a state machine as an **executor**.
 
-It's features are oriented on [*UML's state machine*](https://en.wikipedia.org/wiki/UML_state_machine). 
+Its features are oriented on "[*UML state machine*](https://en.wikipedia.org/wiki/UML_state_machine)". 
 
-We are not so bold as to promise that the execution semantics will comply to the [*Precise Semantics of UML State Machines*](https://www.omg.org/spec/PSSM/1.0/Beta1/)" but aim for a reasonable and tested implementation.
+We are not so bold as to promise that the execution semantics will comply to the "[*Precise Semantics of UML State Machines*](https://www.omg.org/spec/PSSM/)" but aim for a reasonable and tested implementation.
 
 ## Planned Features:
 
@@ -40,7 +40,7 @@ A process with four *states* (**initialized**, **started**, **stopped**, **done*
 
 The *triggers* **start**, **stop** and **quit** can be sent to that process. A *transition* from a *state* is taken once a matching *trigger* is received, else the *default transition* (if any) is used.
 
-The **started** *state* loops through its *default transition* (dashed transition) until it receives a trigger telling it to either **stop** or **quit**. That *default transition* has an *effect* (prefixed with "/")called working **working**.
+The **started** *state* loops through its *default transition* (dashed transition) until it receives a trigger telling it to either **stop** or **quit**. The *effect* of that *default transition* is **working** (prefixed with "/").
 
 ![process](src/v3.mockups/process/process.svg)
 
