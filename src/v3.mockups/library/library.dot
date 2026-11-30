@@ -14,7 +14,6 @@ digraph "" {
 	edge [
 		fontname=arial,
 		fontsize=9,
-		label="\E"
 	];
 	
 	"Im Regal";

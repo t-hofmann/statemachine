@@ -1,0 +1,36 @@
+digraph "" {
+	graph [
+		rankdir="LR",
+		fontname=arial,
+		fontsize=16,
+		label=StateMachine,
+		labeljust=left,
+		labelloc=top,
+	];
+	node [
+		fontname=arial,
+		fillcolor=lightgrey,
+		style=filled
+	];
+	edge [
+		fontname=arial,
+		fontsize=9,
+	];
+
+	"Initial";
+	"End" [penwidth=3];
+
+	subgraph cluster_1 {
+
+		label="Submachine"
+
+		"A";
+		"B" [label=<<font point-size="8">OnEntry<br/><br/></font>B<font point-size="8"><br/><br/>OnExit</font>>];
+		
+		"A" -> "A" [style="dashed"];
+		"A" -> "B" [label="trigger [guard] /effect"];
+	}
+
+	"Initial" -> "A" [style="dashed"];
+	"B" -> "End" [style="dashed"]
+}
