@@ -11,7 +11,7 @@ Overall we aim for a reasonable and tested implementation.
 
 ## Planned Features
 
-![preview](media/preview.svg)
+![preview](media/preview.png)
 
 - **Machine** (recursive model)
   - **Submachines**
