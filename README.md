@@ -1,19 +1,24 @@
 # StateMachine
 
-Project to implement a state machine as an **executor**.
+Project to implement a library to **visualize and execute** a state machine.
 
 Its features are oriented on "[*UML state machine*](https://en.wikipedia.org/wiki/UML_state_machine)". 
 
-We are not so bold as to promise that the execution semantics will comply to the "[*Precise Semantics of UML State Machines*](https://www.omg.org/spec/PSSM/)" but it provides orientation. Overall we aim for a reasonable and tested implementation.
+We are not so bold as to promise that the execution semantics will comply to the "[*Precise Semantics of UML State Machines*](https://www.omg.org/spec/PSSM/)" but it provides orientation. 
 
-## Planned Features:
+Overall we aim for a reasonable and tested implementation.
 
-- **Machine**
+
+## Planned Features
+
+![preview](media/preview.svg)
+
+- **Machine** (recursive model)
   - **Submachines**
   - **States**
-    - OnEntry
-    - OnExit
-  - **Transitions**
+    - OnEntry actions
+    - OnExit actions
+  - **Transitions** (cross submachine borders)
     - Trigger
     - Guards
     - Effect
@@ -27,7 +32,7 @@ We are not so bold as to promise that the execution semantics will comply to the
     - Pseudo States
       - Choice
       - Junction
-      - Fork/Join
+      - Fork/Join (parallel execution)
 - **Export**
   - DOT 
   - SVG
