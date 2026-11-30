@@ -1,9 +1,9 @@
 digraph "" {
 	graph [
 		rankdir="LR",
+		label=<<b>StateMachine<br/><font point-size="10"> </font></b>>,
 		fontname=arial,
-		fontsize=16,
-		label=StateMachine,
+		fontsize=18,
 		labeljust=left,
 		labelloc=top,
 	];
